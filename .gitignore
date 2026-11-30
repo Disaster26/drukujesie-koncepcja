@@ -2,3 +2,5 @@ build.py
 src.html
 src-karta.html
 ceny-ulotki.json
+sekcje.py
+src-miasto.html
