@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Ulotki reklamowe A6, A5, A4, A3 - druk online z darmową dostawą | Drukujesie.pl</title>
 <meta name="description" content="Ulotki reklamowe jedno- i dwustronne w formatach A6, A5, A4 i A3 na kredzie od 135 do 350 g, z foliowaniem mat, błysk lub soft touch. Cena od razu przy wyborze nakładu, darmowa dostawa.">
+<link rel="canonical" href="https://drukujesie.pl/ulotki-reklamowe.html">
 <meta name="theme-color" content="#003046">
 <link rel="preload" href="fonts/saira-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
@@ -251,15 +252,81 @@ section{scroll-margin-top:var(--hh)}
 @media (max-height:520px) and (max-width:760px){.hero-foto{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+/* FAQ */
+.faq{background:#fff}
+.faq-uk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,96px);align-items:start}
+.faq-uk .glowa{display:block;margin:0;position:sticky;top:calc(var(--hh) + 24px)}
+.faq-uk .glowa p{margin-top:14px}
+.faq-uk .glowa a{color:var(--nieb2);font-weight:700}
+.faq-l{border-top:1px solid var(--linia)}
+.faq-l details{border-bottom:1px solid var(--linia)}
+.faq-l summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:700 clamp(17px,1.25vw,20px)/1.3 "Saira",sans-serif;color:var(--gran)}
+.faq-l summary::-webkit-details-marker{display:none}
+.faq-l summary::after{content:"";flex:none;width:12px;height:12px;border:2px solid var(--nieb);border-radius:50%;transition:background .15s}
+.faq-l details[open] summary::after{background:var(--nieb)}
+.faq-l summary:hover{color:var(--nieb2)}
+.faq-l summary:focus-visible{outline:2px solid var(--nieb);outline-offset:4px}
+.faq-l details p{margin:0 0 22px;color:var(--tekst2);font-size:16.5px;max-width:760px}
+/* mapa miast */
+.miasta{background:var(--szary)}
+.miasta-uk{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,96px);align-items:center}
+.pl-mapa{position:relative;max-width:640px;width:100%;margin:0 auto}
+.pl-mapa img,.pl-mapa svg{display:block;width:100%;height:auto}
+.pl-mapa svg{position:absolute;inset:0}
+.pl-mapa circle{fill:#fff;stroke:var(--nieb);stroke-width:3}
+.pl-mapa .baza circle{fill:var(--nieb);stroke:var(--gran)}
+.pl-mapa text{font:600 15px "Archivo",sans-serif;fill:var(--gran);paint-order:stroke;stroke:#DCE8EF;stroke-width:4px;stroke-linejoin:round}
+.pl-mapa .baza text{font-weight:800;font-size:16px}
+.miasta-tx h2{font-size:clamp(28px,2.6vw,44px)}
+.miasta-tx>p{margin-top:16px;color:var(--tekst2);font-size:17px;max-width:620px}
+.miasta-l{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.miasta-l li{font:600 15px/1 "Archivo",sans-serif;color:var(--gran);background:#fff;border:1px solid #CDD7DE;padding:10px 13px}
+.miasta-l li a{color:var(--nieb2);text-decoration:none}
+.miasta-l li.ma{border-color:var(--nieb);box-shadow:inset 0 0 0 1px var(--nieb)}
+.miasta-l li.ma a:hover{text-decoration:underline}
+.miasta-pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:1px solid #CDD7DE}
+.miasta-pk div{padding:16px 16px 0 0}
+.miasta-pk div+div{padding-left:16px;border-left:1px solid #CDD7DE}
+.miasta-pk b{display:block;font:780 24px/1.1 "Saira",sans-serif;color:var(--gran)}
+.miasta-pk span{font-size:14px;color:var(--tekst2)}
+/* blog */
+.blog-s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.wpis{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linia);text-decoration:none;color:inherit;transition:border-color .15s}
+.wpis:hover{border-color:var(--nieb)}
+.wpis figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--tlo-prod)}
+.wpis img{width:100%;height:100%;object-fit:cover}
+.wpis div{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.wpis small{font:600 13px/1 "Archivo",sans-serif;color:var(--nieb2);text-transform:uppercase;letter-spacing:.06em}
+.wpis h3{font-size:21px;line-height:1.25;color:var(--gran)}
+.wpis p{color:var(--tekst2);font-size:15.5px}
+.wpis em{margin-top:auto;font-style:normal;font-weight:700;color:var(--gran);font-size:15px}
+.blog-lin{border-top:1px solid var(--linia)}
+.blog-w{margin-top:28px}
+.blog-w a{font-weight:700;color:var(--nieb2)}
+@media (max-width:1180px){
+ .faq-uk,.miasta-uk{grid-template-columns:minmax(0,1fr)}
+ .faq-uk .glowa{position:static}
+ .blog-s{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+ .blog-s{grid-template-columns:minmax(0,1fr);gap:18px}
+ .pl-mapa text{font-size:17px}
+ .pl-mapa .baza text{font-size:18px}
+ .miasta-pk b{font-size:20px}
+ .miasta-pk div+div{padding-left:10px}
+ .miasta-pk div{padding-right:10px}
+}
+
+
 /* karta produktu */
 .okr{padding:22px 0 0;font-size:14px;color:var(--tekst2)}
 .okr ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 0}
 .okr li+li::before{content:"/";margin:0 8px;color:#A9B6BF}
 .okr a{text-decoration:none}.okr a:hover{color:var(--nieb)}
 .karta{padding:22px 0 clamp(56px,6vw,96px)}
-.karta-uk{display:grid;grid-template-columns:minmax(0,800px) minmax(0,1fr);gap:clamp(28px,4vw,72px);align-items:start}
-/* galeria */
-.gal{position:sticky;top:calc(var(--hh) + 20px);max-width:800px;width:100%}
+.k-top{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(24px,3vw,56px);align-items:start}
+/* galeria (mniejsza, u góry) */
+.gal{max-width:440px;width:100%}
 .gal-ok{position:relative;background:var(--tlo-prod);border:1px solid var(--linia)}
 .gal-pas{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
 .gal-pas::-webkit-scrollbar{display:none}
@@ -271,7 +338,7 @@ section{scroll-margin-top:var(--hh)}
 .gal-str svg{width:18px;height:18px}
 .gal-str.lw{left:14px}.gal-str.pr{right:14px}
 .gal-licz{position:absolute;right:14px;bottom:12px;background:rgba(0,48,70,.86);color:#fff;font:600 13px/1 "Archivo",sans-serif;padding:7px 10px;z-index:3}
-.gal-min{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.gal-min{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
 .gal-min button{padding:0;border:1px solid var(--linia);background:var(--tlo-prod);cursor:pointer;aspect-ratio:4/3;overflow:hidden}
 .gal-min button[aria-current=true]{border-color:var(--nieb);box-shadow:inset 0 0 0 2px var(--nieb)}
 .gal-min img{width:100%;height:100%;object-fit:cover}
@@ -282,7 +349,25 @@ section{scroll-margin-top:var(--hh)}
 .k-plusy li{display:flex;align-items:center;gap:8px}
 .k-plusy li::before{content:"";width:9px;height:9px;border:2px solid var(--nieb);border-radius:50%}
 .k-plusy li.dost::before{border:0;background:var(--ziel)}
-.konfig{margin-top:26px;border:1px solid var(--linia);background:#fff}
+.k-fakty{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:24px 0 0;border-top:1px solid var(--linia);border-bottom:1px solid var(--linia)}
+.k-fakty div{padding:14px 16px 14px 0}
+.k-fakty div+div{padding-left:16px;border-left:1px solid var(--linia)}
+.k-fakty dt{font-size:13px;color:var(--tekst2)}
+.k-fakty dd{margin:4px 0 0;font:700 17px/1.25 "Saira",sans-serif;color:var(--gran)}
+.k-skok{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px}
+.k-skok a{font-weight:700;color:var(--nieb2);text-decoration:none;border-bottom:1px solid #9CC6E8}
+.k-skok a:hover{color:var(--gran);border-color:var(--gran)}
+/* konfigurator w trzech krokach */
+.konfig{margin-top:clamp(28px,3vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr) minmax(0,.92fr);border:1px solid var(--linia);background:#fff;align-items:stretch}
+.kol{min-width:0;border-right:1px solid var(--linia)}
+.kol:last-child{border-right:0;background:var(--szary)}
+.kol-in{position:sticky;top:calc(var(--hh) + 12px)}
+.krok{display:flex;align-items:center;gap:14px;background:var(--gran);color:#fff;padding:15px clamp(16px,1.6vw,24px);font:700 19px/1.15 "Saira",sans-serif}
+.krok b{font:800 36px/1 "Saira",sans-serif;color:#7CC4FF}
+.krok small{display:block;font:500 13px/1.3 "Archivo",sans-serif;color:#CBD9E3;margin-top:2px}
+.kol .k-par:last-child{border-bottom:0}
+.kol .opcje{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kol .k-dwa{grid-template-columns:minmax(0,1fr)}
 .k-par{padding:18px clamp(16px,1.6vw,24px);border-bottom:1px solid var(--linia)}
 .k-par>span,.k-par>label>span{display:flex;justify-content:space-between;gap:12px;font:700 16px/1.3 "Saira",sans-serif;color:var(--gran);margin-bottom:10px}
 .k-par>span small,.k-par>label>span small{font:500 13.5px/1.3 "Archivo",sans-serif;color:var(--tekst2)}
@@ -295,7 +380,7 @@ section{scroll-margin-top:var(--hh)}
 .opcje label:hover b{border-color:var(--nieb)}
 .opcje input:checked+b{border-color:var(--nieb);background:#EAF4FC;box-shadow:inset 0 0 0 1px var(--nieb)}
 .opcje input:focus-visible+b{outline:2px solid var(--nieb);outline-offset:2px}
-.opcje input:disabled+b{color:#9AA7B0;border-style:dashed;cursor:not-allowed;background:#fff;box-shadow:none}
+.opcje input:disabled+b{color:#66737C;border-style:dashed;cursor:not-allowed;background:#fff;box-shadow:none}
 .k-sel{position:relative}
 .k-sel select{appearance:none;-webkit-appearance:none;width:100%;font:600 16px/1.2 "Archivo",sans-serif;color:var(--gran);padding:14px 44px 14px 14px;border:1px solid #C8D2D9;border-radius:0;background:#fff;cursor:pointer}
 .k-sel::after{content:"";position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid var(--gran);border-bottom:2px solid var(--gran);transform:translateY(-70%) rotate(45deg);pointer-events:none}
@@ -371,11 +456,19 @@ section{scroll-margin-top:var(--hh)}
 .wymiar i{width:26px;height:0;border-top:2px solid;flex:none}
 /* powiązane */
 .pow .siatka{grid-template-columns:repeat(4,minmax(0,1fr))}
+
 /* pasek zamówienia na telefonie */
 .k-pasek{display:none}
 @media (max-width:1180px){
- .karta-uk,.opis-uk{grid-template-columns:minmax(0,1fr)}
- .gal{position:relative;top:auto;margin:0 auto}
+ .opis-uk{grid-template-columns:minmax(0,1fr)}
+ .k-top{grid-template-columns:minmax(0,360px) minmax(0,1fr)}
+ .k-fakty{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .k-fakty div:nth-child(3){padding-left:0;border-left:0}
+ .k-fakty div:nth-child(n+3){border-top:1px solid var(--linia)}
+ .konfig{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kol:nth-child(2){border-right:0}
+ .kol:last-child{grid-column:1/-1;border-top:1px solid var(--linia)}
+ .kol-in{position:static}
  .pow .siatka{grid-template-columns:repeat(3,minmax(0,1fr))}
  .plk-g{grid-template-columns:repeat(2,minmax(0,1fr))}
  .plk-g div,.plk-g div:not(:nth-child(3n)),.plk-g div:not(:nth-child(3n+1)){padding:20px 22px 20px 0;border-right:0}
@@ -385,6 +478,16 @@ section{scroll-margin-top:var(--hh)}
 @media (max-width:760px){
  .okr{padding-top:14px;font-size:13px}
  .karta{padding-top:14px;padding-bottom:40px}
+ .k-top{grid-template-columns:minmax(0,1fr);gap:18px}
+ .gal{max-width:none}
+ .gal-pas figure{aspect-ratio:16/10}
+ .konfig{grid-template-columns:minmax(0,1fr)}
+ .kol{border-right:0}
+ .kol+.kol{border-top:1px solid var(--linia)}
+ .kol .opcje{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .krok{font-size:17.5px}
+ .krok b{font-size:30px}
+ .k-fakty dd{font-size:16px}
  .gal-ok{margin:0 -18px;border-left:0;border-right:0}
  .gal-str{display:none}
  .gal-ok.zn::before,.gal-ok.zn::after{display:none}
@@ -443,7 +546,8 @@ section{scroll-margin-top:var(--hh)}
 </nav>
 
 <section class="karta" aria-labelledby="h1">
- <div class="wrap karta-uk">
+ <div class="wrap">
+  <div class="k-top">
   <div class="gal" id="gal" aria-roledescription="galeria" aria-label="Zdjęcia produktu">
    <div class="gal-ok zn">
     <div class="gal-pas" id="galpas">
@@ -468,8 +572,19 @@ section{scroll-margin-top:var(--hh)}
    <h1 id="h1">Ulotki reklamowe</h1>
    <p class="k-krotko">Lekkie, poręczne i zawsze pod ręką: na targi, do paczki z zamówieniem albo do rozdania na ulicy. Drukujemy jedno- i dwustronne, na kredzie od 135 do 350 g, z foliowaniem mat, błysk lub soft touch.</p>
    <ul class="k-plusy"><li class="dost">Darmowa dostawa</li><li>Sprawdzenie pliku gratis</li><li>Od 50 sztuk</li></ul>
+   <dl class="k-fakty">
+    <div><dt>Formaty</dt><dd>A6, A5, A4, A3</dd></div>
+    <div><dt>Papier</dt><dd>kreda 135-350 g</dd></div>
+    <div><dt>Nakład</dt><dd>od 50 szt.</dd></div>
+    <div><dt>Wysyłka</dt><dd id="wys2">3 dni robocze</dd></div>
+   </dl>
+   <div class="k-skok"><a href="#szczegoly">Opis i specyfikacja</a><a href="#p-plik" data-zak="t-plik">Jak przygotować plik</a><a href="#faq">Pytania i odpowiedzi</a></div>
+  </div>
+  </div>
 
-   <form class="konfig" id="konfig" onsubmit="return false" aria-label="Wybór parametrów i zamówienie">
+  <form class="konfig" id="konfig" onsubmit="return false" aria-label="Wybór parametrów i zamówienie">
+   <div class="kol">
+    <div class="krok"><b>1</b><span>Wybierz parametry<small>format, papier, zadruk</small></span></div>
     <fieldset class="k-par" style="border:0;margin:0;min-width:0">
      <span>Format <small>wymiar po obcięciu</small></span>
      <div class="opcje" role="radiogroup">
@@ -504,6 +619,9 @@ section{scroll-margin-top:var(--hh)}
       <label><input type="radio" name="z" value="2c"><b>Czarny<small>dwustronnie</small></b></label>
      </div>
     </fieldset>
+   </div>
+   <div class="kol">
+    <div class="krok"><b>2</b><span>Wybierz nakład<small>cena za cały nakład, netto i brutto</small></span></div>
     <div class="k-par">
      <span>Nakład <small>cena za cały nakład</small></span>
      <table class="nak2">
@@ -512,6 +630,9 @@ section{scroll-margin-top:var(--hh)}
      </table>
      <p class="k-uwaga">Większy nakład lub inna ilość? Wycenimy ją indywidualnie.</p>
     </div>
+   </div>
+   <div class="kol"><div class="kol-in">
+    <div class="krok"><b>3</b><span>Podsumowanie i zamówienie<small>termin, plik, koszyk</small></span></div>
     <fieldset class="k-par" style="border:0;margin:0;min-width:0">
      <span>Czas realizacji</span>
      <div class="opcje dwa">
@@ -537,9 +658,9 @@ section{scroll-margin-top:var(--hh)}
      <p class="k-info" id="kinfo" aria-live="polite"></p>
      <p>Warunkiem wysyłki jest opłacenie zamówienia i dogranie poprawnie przygotowanego pliku do godz. 12:00. Ceny z cennika sklepu drukujesie.pl z 29.11.2026.</p>
     </div>
-   </form>
-   <div class="pomoc">Potrzebujesz porady? <a href="tel:+48731977433">+48 731 977 433</a><a href="mailto:kontakt@drukujesie.pl">kontakt@drukujesie.pl</a></div>
-  </div>
+   </div></div>
+  </form>
+  <div class="pomoc">Potrzebujesz porady? <a href="tel:+48731977433">+48 731 977 433</a><a href="mailto:kontakt@drukujesie.pl">kontakt@drukujesie.pl</a></div>
  </div>
 </section>
 
@@ -613,6 +734,26 @@ section{scroll-margin-top:var(--hh)}
  </div>
 </section>
 
+<section class="sek faq" id="faq" aria-labelledby="h-faq">
+ <div class="wrap faq-uk">
+  <div class="glowa"><h2 id="h-faq">Pytania o druk ulotek</h2><p>Krótko o cenach, papierze, terminach i plikach. Nie ma tu Twojego pytania? Napisz na <a href="mailto:kontakt@drukujesie.pl">kontakt@drukujesie.pl</a>.</p></div>
+  <div class="faq-l"><details open><summary>Ile kosztuje druk ulotek?</summary><p>Cena zależy od formatu, papieru, zadruku, foliowania i nakładu. Konfigurator powyżej pokazuje kwotę netto i brutto dla każdego nakładu od razu po wybraniu parametrów. Przykładowo 50 ulotek A6 na kredzie matowej 350 g z zadrukiem jednostronnym kosztuje 62,68 zł brutto, z dostawą.</p></details><details><summary>Jaki papier wybrać na ulotki?</summary><p>Do rozdawania na ulicy i do skrzynek wystarczy kreda 135-170 g: jest lekka i tania przy dużych nakładach. Ulotki, które mają zostać na dłużej, jak cenniki czy menu, warto drukować na kredzie 250-350 g, najlepiej z folią mat lub soft touch.</p></details><details><summary>Ile trwa realizacja zamówienia?</summary><p>Ulotki wysyłamy w 3 dni robocze od opłacenia zamówienia i akceptacji pliku. Zamówienia złożone po godzinie 11:00 liczymy od kolejnego dnia roboczego. Szacowaną datę wysyłki widać w podsumowaniu zamówienia.</p></details><details><summary>Ile kosztuje dostawa?</summary><p>Dostawa kurierem lub do Paczkomatu jest darmowa na terenie całej Polski, niezależnie od wielkości zamówienia.</p></details><details><summary>Jak przygotować plik do druku?</summary><p>Najlepiej jako PDF w skali 1:1, 300 dpi, w kolorach CMYK, ze spadem 2 mm z każdej strony i ważnymi elementami co najmniej 5 mm od linii cięcia. Szczegóły są w zakładce "Przygotowanie pliku".</p></details><details><summary>Czy sprawdzacie plik przed drukiem?</summary><p>Tak, każdy plik bezpłatnie sprawdzamy przed drukiem. Jeśli coś wymaga poprawy, na przykład brakuje spadów albo zdjęcia mają za niską rozdzielczość, dajemy znać przed uruchomieniem produkcji.</p></details><details><summary>Nie mam projektu ulotki. Co zrobić?</summary><p>Przy zamówieniu zaznacz, że potrzebujesz projektu. Nasz grafik przygotuje ulotkę na podstawie Twoich materiałów, a wycenę projektu podamy po kontakcie.</p></details><details><summary>Czy mogę zamówić więcej niż 1000 sztuk?</summary><p>Tak. Większe nakłady i nietypowe formaty wyceniamy indywidualnie: wystarczy napisać na kontakt@drukujesie.pl albo zadzwonić pod numer +48 731 977 433.</p></details></div>
+ </div>
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ile kosztuje druk ulotek?", "acceptedAnswer": {"@type": "Answer", "text": "Cena zależy od formatu, papieru, zadruku, foliowania i nakładu. Konfigurator powyżej pokazuje kwotę netto i brutto dla każdego nakładu od razu po wybraniu parametrów. Przykładowo 50 ulotek A6 na kredzie matowej 350 g z zadrukiem jednostronnym kosztuje 62,68 zł brutto, z dostawą."}}, {"@type": "Question", "name": "Jaki papier wybrać na ulotki?", "acceptedAnswer": {"@type": "Answer", "text": "Do rozdawania na ulicy i do skrzynek wystarczy kreda 135-170 g: jest lekka i tania przy dużych nakładach. Ulotki, które mają zostać na dłużej, jak cenniki czy menu, warto drukować na kredzie 250-350 g, najlepiej z folią mat lub soft touch."}}, {"@type": "Question", "name": "Ile trwa realizacja zamówienia?", "acceptedAnswer": {"@type": "Answer", "text": "Ulotki wysyłamy w 3 dni robocze od opłacenia zamówienia i akceptacji pliku. Zamówienia złożone po godzinie 11:00 liczymy od kolejnego dnia roboczego. Szacowaną datę wysyłki widać w podsumowaniu zamówienia."}}, {"@type": "Question", "name": "Ile kosztuje dostawa?", "acceptedAnswer": {"@type": "Answer", "text": "Dostawa kurierem lub do Paczkomatu jest darmowa na terenie całej Polski, niezależnie od wielkości zamówienia."}}, {"@type": "Question", "name": "Jak przygotować plik do druku?", "acceptedAnswer": {"@type": "Answer", "text": "Najlepiej jako PDF w skali 1:1, 300 dpi, w kolorach CMYK, ze spadem 2 mm z każdej strony i ważnymi elementami co najmniej 5 mm od linii cięcia. Szczegóły są w zakładce \"Przygotowanie pliku\"."}}, {"@type": "Question", "name": "Czy sprawdzacie plik przed drukiem?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, każdy plik bezpłatnie sprawdzamy przed drukiem. Jeśli coś wymaga poprawy, na przykład brakuje spadów albo zdjęcia mają za niską rozdzielczość, dajemy znać przed uruchomieniem produkcji."}}, {"@type": "Question", "name": "Nie mam projektu ulotki. Co zrobić?", "acceptedAnswer": {"@type": "Answer", "text": "Przy zamówieniu zaznacz, że potrzebujesz projektu. Nasz grafik przygotuje ulotkę na podstawie Twoich materiałów, a wycenę projektu podamy po kontakcie."}}, {"@type": "Question", "name": "Czy mogę zamówić więcej niż 1000 sztuk?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Większe nakłady i nietypowe formaty wyceniamy indywidualnie: wystarczy napisać na kontakt@drukujesie.pl albo zadzwonić pod numer +48 731 977 433."}}]}</script>
+</section>
+
+<section class="sek miasta" id="miasta" aria-labelledby="h-mia">
+ <div class="wrap miasta-uk">
+  <div class="pl-mapa"><img src="img/polska.svg" alt="" width="600" height="558" loading="lazy"><svg viewBox="0 0 600 558" role="img" aria-label="Mapa Polski z miastami, do których wysyłamy wydruki"><g><circle cx="32.0" cy="139.1" r="6"/><text x="44.0" y="144.1" text-anchor="start">Szczecin</text></g><g><circle cx="270.9" cy="52.0" r="6"/><text x="282.9" y="57.0" text-anchor="start">Gdańsk</text></g><g><circle cx="377.5" cy="106.0" r="6"/><text x="389.5" y="111.0" text-anchor="start">Olsztyn</text></g><g><circle cx="533.6" cy="167.5" r="6"/><text x="521.6" y="172.5" text-anchor="end">Białystok</text></g><g><circle cx="233.6" cy="168.4" r="6"/><text x="221.6" y="173.4" text-anchor="end">Bydgoszcz</text></g><g><circle cx="268.0" cy="178.8" r="6"/><text x="280.0" y="183.8" text-anchor="start">Toruń</text></g><g><circle cx="72.2" cy="205.3" r="6"/><text x="84.2" y="210.3" text-anchor="start">Gorzów Wlkp.</text></g><g><circle cx="170.7" cy="235.6" r="6"/><text x="182.7" y="240.6" text-anchor="start">Poznań</text></g><g><circle cx="408.3" cy="252.6" r="6"/><text x="420.3" y="257.6" text-anchor="start">Warszawa</text></g><g><circle cx="88.0" cy="280.1" r="6"/><text x="88.0" y="305.1" text-anchor="middle">Zielona Góra</text></g><g><circle cx="318.1" cy="297.1" r="6"/><text x="330.1" y="302.1" text-anchor="start">Łódź</text></g><g><circle cx="499.2" cy="345.4" r="6"/><text x="487.2" y="350.4" text-anchor="end">Lublin</text></g><g><circle cx="177.1" cy="358.6" r="6"/><text x="165.1" y="363.6" text-anchor="end">Wrocław</text></g><g><circle cx="386.2" cy="381.3" r="6"/><text x="398.2" y="386.3" text-anchor="start">Kielce</text></g><g><circle cx="228.9" cy="400.2" r="6"/><text x="240.9" y="405.2" text-anchor="start">Opole</text></g><g><circle cx="292.4" cy="439.0" r="6"/><text x="280.4" y="444.0" text-anchor="end">Katowice</text></g><g><circle cx="346.0" cy="457.9" r="6"/><text x="358.0" y="462.9" text-anchor="start">Kraków</text></g><g><circle cx="466.0" cy="459.8" r="6"/><text x="478.0" y="464.8" text-anchor="start">Rzeszów</text></g><g class="baza"><circle cx="186.4" cy="291.4" r="8"/><text x="199.4" y="279.4">Pogorzela: drukarnia</text></g></svg></div>
+  <div class="miasta-tx">
+   <h2 id="h-mia">Druk ulotek w Twojej miejscowości</h2>
+   <p>Ulotki drukujemy w Pogorzeli koło Gostynia i wysyłamy do każdej miejscowości w Polsce, kurierem albo do Paczkomatu, za darmo. Zamawiasz online, wgrywasz plik, a ulotki przychodzą pod wskazany adres.</p>
+   <ul class="miasta-l"><li>Ulotki Szczecin</li><li>Ulotki Gdańsk</li><li>Ulotki Olsztyn</li><li>Ulotki Białystok</li><li>Ulotki Bydgoszcz</li><li>Ulotki Toruń</li><li>Ulotki Gorzów Wlkp.</li><li class="ma"><a href="drukarnia-internetowa-poznan.html">Ulotki Poznań</a></li><li>Ulotki Warszawa</li><li>Ulotki Zielona Góra</li><li>Ulotki Łódź</li><li>Ulotki Lublin</li><li>Ulotki Wrocław</li><li>Ulotki Kielce</li><li>Ulotki Opole</li><li>Ulotki Katowice</li><li>Ulotki Kraków</li><li>Ulotki Rzeszów</li></ul>
+   <div class="miasta-pk"><div><b>0 zł</b><span>dostawa kurierem lub do Paczkomatu</span></div><div><b>3 dni</b><span>robocze do wysyłki ulotek</span></div><div><b>24 h</b><span>ekspres dla wybranych produktów</span></div></div>
+  </div>
+ </div>
+</section>
+
 <section class="sek pow" aria-labelledby="h-pow">
  <div class="wrap">
   <div class="glowa"><h2 id="h-pow">Często zamawiane razem</h2><p>Materiały, które klienci dobierają do ulotek na targi, otwarcia i akcje promocyjne.</p></div>
@@ -622,6 +763,12 @@ section{scroll-margin-top:var(--hh)}
    <a class="prod zn" href="./#produkty"><figure><img src="img/rollup-420.webp" srcset="img/rollup-420.webp 420w, img/rollup-800.webp 800w" sizes="(max-width:760px) 68vw, (max-width:1180px) 30vw, 22vw" width="420" height="420" loading="lazy" decoding="async" alt="Rollupy" draggable="false"></figure><div class="prod-op"><h3>Rollupy</h3><p>85x200 cm, blockout 240 g, kaseta 2 kg</p><div class="cena">od <b>313,86 zł</b> brutto / 1 szt.</div></div></a>
    <a class="prod zn" href="./#produkty"><figure><img src="img/notesy-420.webp" srcset="img/notesy-420.webp 420w, img/notesy-800.webp 800w" sizes="(max-width:760px) 68vw, (max-width:1180px) 30vw, 22vw" width="420" height="420" loading="lazy" decoding="async" alt="Notesy z okładką" draggable="false"></figure><div class="prod-op"><h3>Notesy z okładką</h3><p>A4, A5, A6, DL, klejone, 25 kart i więcej</p><div class="cena">od <b>353,12 zł</b> brutto / 50 szt.</div></div></a>
   </div>
+ </div>
+</section>
+<section class="sek szara" id="blog" aria-labelledby="h-blog">
+ <div class="wrap">
+  <div class="glowa"><h2 id="h-blog">Z bloga: wszystko o ulotkach</h2><p>Poradniki, które pomagają zamówić ulotki bez poprawek i dopłat.</p></div>
+  <div class="blog-s"><article class="wpis"><figure><img src="img/ulotki-g1.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Poradnik</small><h3>Jak przygotować ulotkę do druku: spady, CMYK i 300 dpi</h3><p>Najczęstsze błędy w plikach i krótka lista kontrolna przed wysłaniem projektu do drukarni.</p><em>5 min czytania</em></div></article><article class="wpis"><figure><img src="img/ulotki-g2.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Papier i wykończenie</small><h3>Jaki papier na ulotki: 135 g, 170 g czy 350 g?</h3><p>Kiedy wystarczy cienka kreda, a kiedy warto dopłacić do grubszego papieru i folii soft touch.</p><em>4 min czytania</em></div></article><article class="wpis"><figure><img src="img/ulotki-g3.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Marketing</small><h3>Ulotka A6 czy DL? Format dobrany do akcji promocyjnej</h3><p>Który format sprawdzi się na targach, w paczce z zamówieniem, a który przy otwarciu lokalu.</p><em>4 min czytania</em></div></article></div>
  </div>
 </section>
 </main>
@@ -690,7 +837,7 @@ var CENY={"n":[50,100,200,300,400,500,1000],"c":{"A6|mat350|1k|brak":[[5096,6268
   if(!rob(d)||d.getHours()>=11){do{d.setDate(d.getDate()+1)}while(!rob(d))}
   for(var k=0;k<3;){d.setDate(d.getDate()+1);if(rob(d))k++}
   var t=('0'+d.getDate()).slice(-2)+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear();
-  document.getElementById('wys').textContent=t;document.getElementById('tstd').textContent='wysyłka '+t;})();
+  document.getElementById('wys').textContent=t;var w2=document.getElementById('wys2');if(w2)w2.textContent=t;document.getElementById('tstd').textContent='wysyłka '+t;})();
  // pole pliku (pokazowe)
  var pl=document.getElementById('plik'),pi=document.getElementById('plikin');
  function pokaz(fl){if(!fl)return;pl.classList.add('ma');document.getElementById('pliknaz').textContent=fl.name;document.getElementById('plikop').textContent=(fl.size/1048576).toFixed(1).replace('.',',')+' MB, plik zostanie sprawdzony przed drukiem'}
@@ -704,6 +851,7 @@ var CENY={"n":[50,100,200,300,400,500,1000],"c":{"A6|mat350|1k|brak":[[5096,6268
  // zakładki
  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
  function zak(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+ document.querySelectorAll('[data-zak]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();zak(document.getElementById(a.dataset.zak));document.getElementById('szczegoly').scrollIntoView({behavior:'smooth'})})});
  tabs.forEach(function(t,i){t.addEventListener('click',function(){zak(t)});t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n2=tabs[(i+k+tabs.length)%tabs.length];zak(n2);n2.focus()}})});
  // pasek zamówienia na telefonie: widoczny, gdy podsumowanie jest poza ekranem
  var kp=document.getElementById('kpasek'),ks=document.querySelector('.k-suma'),gal=document.getElementById('gal');

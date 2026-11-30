@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Drukarnia internetowa Drukujesie.pl - ulotki, wizytówki, kalendarze, rollupy</title>
 <meta name="description" content="Drukarnia internetowa z darmową dostawą w Polsce. Ulotki, wizytówki, kalendarze 2027, rollupy, folie i kostki mikrofonowe. Cena i termin wysyłki od razu przy wyborze nakładu.">
+<link rel="canonical" href="https://drukujesie.pl/">
 <meta name="theme-color" content="#003046">
 <link rel="preload" href="fonts/saira-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
@@ -250,6 +251,72 @@ section{scroll-margin-top:var(--hh)}
 }
 @media (max-height:520px) and (max-width:760px){.hero-foto{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-uk{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,96px);align-items:start}
+.faq-uk .glowa{display:block;margin:0;position:sticky;top:calc(var(--hh) + 24px)}
+.faq-uk .glowa p{margin-top:14px}
+.faq-uk .glowa a{color:var(--nieb2);font-weight:700}
+.faq-l{border-top:1px solid var(--linia)}
+.faq-l details{border-bottom:1px solid var(--linia)}
+.faq-l summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:700 clamp(17px,1.25vw,20px)/1.3 "Saira",sans-serif;color:var(--gran)}
+.faq-l summary::-webkit-details-marker{display:none}
+.faq-l summary::after{content:"";flex:none;width:12px;height:12px;border:2px solid var(--nieb);border-radius:50%;transition:background .15s}
+.faq-l details[open] summary::after{background:var(--nieb)}
+.faq-l summary:hover{color:var(--nieb2)}
+.faq-l summary:focus-visible{outline:2px solid var(--nieb);outline-offset:4px}
+.faq-l details p{margin:0 0 22px;color:var(--tekst2);font-size:16.5px;max-width:760px}
+/* mapa miast */
+.miasta{background:var(--szary)}
+.miasta-uk{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,96px);align-items:center}
+.pl-mapa{position:relative;max-width:640px;width:100%;margin:0 auto}
+.pl-mapa img,.pl-mapa svg{display:block;width:100%;height:auto}
+.pl-mapa svg{position:absolute;inset:0}
+.pl-mapa circle{fill:#fff;stroke:var(--nieb);stroke-width:3}
+.pl-mapa .baza circle{fill:var(--nieb);stroke:var(--gran)}
+.pl-mapa text{font:600 15px "Archivo",sans-serif;fill:var(--gran);paint-order:stroke;stroke:#DCE8EF;stroke-width:4px;stroke-linejoin:round}
+.pl-mapa .baza text{font-weight:800;font-size:16px}
+.miasta-tx h2{font-size:clamp(28px,2.6vw,44px)}
+.miasta-tx>p{margin-top:16px;color:var(--tekst2);font-size:17px;max-width:620px}
+.miasta-l{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.miasta-l li{font:600 15px/1 "Archivo",sans-serif;color:var(--gran);background:#fff;border:1px solid #CDD7DE;padding:10px 13px}
+.miasta-l li a{color:var(--nieb2);text-decoration:none}
+.miasta-l li.ma{border-color:var(--nieb);box-shadow:inset 0 0 0 1px var(--nieb)}
+.miasta-l li.ma a:hover{text-decoration:underline}
+.miasta-pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:1px solid #CDD7DE}
+.miasta-pk div{padding:16px 16px 0 0}
+.miasta-pk div+div{padding-left:16px;border-left:1px solid #CDD7DE}
+.miasta-pk b{display:block;font:780 24px/1.1 "Saira",sans-serif;color:var(--gran)}
+.miasta-pk span{font-size:14px;color:var(--tekst2)}
+/* blog */
+.blog-s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.wpis{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linia);text-decoration:none;color:inherit;transition:border-color .15s}
+.wpis:hover{border-color:var(--nieb)}
+.wpis figure{margin:0;aspect-ratio:16/9;overflow:hidden;background:var(--tlo-prod)}
+.wpis img{width:100%;height:100%;object-fit:cover}
+.wpis div{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.wpis small{font:600 13px/1 "Archivo",sans-serif;color:var(--nieb2);text-transform:uppercase;letter-spacing:.06em}
+.wpis h3{font-size:21px;line-height:1.25;color:var(--gran)}
+.wpis p{color:var(--tekst2);font-size:15.5px}
+.wpis em{margin-top:auto;font-style:normal;font-weight:700;color:var(--gran);font-size:15px}
+.blog-lin{border-top:1px solid var(--linia)}
+.blog-w{margin-top:28px}
+.blog-w a{font-weight:700;color:var(--nieb2)}
+@media (max-width:1180px){
+ .faq-uk,.miasta-uk{grid-template-columns:minmax(0,1fr)}
+ .faq-uk .glowa{position:static}
+ .blog-s{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+ .blog-s{grid-template-columns:minmax(0,1fr);gap:18px}
+ .pl-mapa text{font-size:17px}
+ .pl-mapa .baza text{font-size:18px}
+ .miasta-pk b{font-size:20px}
+ .miasta-pk div+div{padding-left:10px}
+ .miasta-pk div{padding-right:10px}
+}
+
 </style>
 </head>
 <body>
@@ -417,6 +484,33 @@ section{scroll-margin-top:var(--hh)}
    <article class="op zn"><span class="gw" aria-label="5 na 5">★★★★★</span><p>Ekspresowo wydrukowali dla nas plakaty, które były już kolejnego dnia w naszych rękach! Szczerze polecam!</p><div><b>Radek / Visual Design</b>20.02.2023</div></article>
    <article class="op zn"><span class="gw" aria-label="5 na 5">★★★★★</span><p>Fachowa obsługa i doradztwo oraz fantastyczna jakość druku. Zamówienie zrealizowane błyskawicznie! Zdecydowanie polecam!</p><div><b>Monika Czemplińska</b>01.08.2024</div></article>
   </div>
+ </div>
+</section>
+
+<section class="sek miasta" id="miasta" aria-labelledby="h-mia">
+ <div class="wrap miasta-uk">
+  <div class="pl-mapa"><img src="img/polska.svg" alt="" width="600" height="558" loading="lazy"><svg viewBox="0 0 600 558" role="img" aria-label="Mapa Polski z miastami, do których wysyłamy wydruki"><g><circle cx="32.0" cy="139.1" r="6"/><text x="44.0" y="144.1" text-anchor="start">Szczecin</text></g><g><circle cx="270.9" cy="52.0" r="6"/><text x="282.9" y="57.0" text-anchor="start">Gdańsk</text></g><g><circle cx="377.5" cy="106.0" r="6"/><text x="389.5" y="111.0" text-anchor="start">Olsztyn</text></g><g><circle cx="533.6" cy="167.5" r="6"/><text x="521.6" y="172.5" text-anchor="end">Białystok</text></g><g><circle cx="233.6" cy="168.4" r="6"/><text x="221.6" y="173.4" text-anchor="end">Bydgoszcz</text></g><g><circle cx="268.0" cy="178.8" r="6"/><text x="280.0" y="183.8" text-anchor="start">Toruń</text></g><g><circle cx="72.2" cy="205.3" r="6"/><text x="84.2" y="210.3" text-anchor="start">Gorzów Wlkp.</text></g><g><circle cx="170.7" cy="235.6" r="6"/><text x="182.7" y="240.6" text-anchor="start">Poznań</text></g><g><circle cx="408.3" cy="252.6" r="6"/><text x="420.3" y="257.6" text-anchor="start">Warszawa</text></g><g><circle cx="88.0" cy="280.1" r="6"/><text x="88.0" y="305.1" text-anchor="middle">Zielona Góra</text></g><g><circle cx="318.1" cy="297.1" r="6"/><text x="330.1" y="302.1" text-anchor="start">Łódź</text></g><g><circle cx="499.2" cy="345.4" r="6"/><text x="487.2" y="350.4" text-anchor="end">Lublin</text></g><g><circle cx="177.1" cy="358.6" r="6"/><text x="165.1" y="363.6" text-anchor="end">Wrocław</text></g><g><circle cx="386.2" cy="381.3" r="6"/><text x="398.2" y="386.3" text-anchor="start">Kielce</text></g><g><circle cx="228.9" cy="400.2" r="6"/><text x="240.9" y="405.2" text-anchor="start">Opole</text></g><g><circle cx="292.4" cy="439.0" r="6"/><text x="280.4" y="444.0" text-anchor="end">Katowice</text></g><g><circle cx="346.0" cy="457.9" r="6"/><text x="358.0" y="462.9" text-anchor="start">Kraków</text></g><g><circle cx="466.0" cy="459.8" r="6"/><text x="478.0" y="464.8" text-anchor="start">Rzeszów</text></g><g class="baza"><circle cx="186.4" cy="291.4" r="8"/><text x="199.4" y="279.4">Pogorzela: drukarnia</text></g></svg></div>
+  <div class="miasta-tx">
+   <h2 id="h-mia">Drukarnia internetowa w Twoim mieście</h2>
+   <p>Drukujemy w Pogorzeli koło Gostynia i wysyłamy zamówienia do firm w całej Polsce, kurierem albo do Paczkomatu, bez kosztów dostawy. Sprawdź, jak wygląda zamawianie druku w Twoim mieście.</p>
+   <ul class="miasta-l"><li>Drukarnia Szczecin</li><li>Drukarnia Gdańsk</li><li>Drukarnia Olsztyn</li><li>Drukarnia Białystok</li><li>Drukarnia Bydgoszcz</li><li>Drukarnia Toruń</li><li>Drukarnia Gorzów Wlkp.</li><li class="ma"><a href="drukarnia-internetowa-poznan.html">Drukarnia Poznań</a></li><li>Drukarnia Warszawa</li><li>Drukarnia Zielona Góra</li><li>Drukarnia Łódź</li><li>Drukarnia Lublin</li><li>Drukarnia Wrocław</li><li>Drukarnia Kielce</li><li>Drukarnia Opole</li><li>Drukarnia Katowice</li><li>Drukarnia Kraków</li><li>Drukarnia Rzeszów</li></ul>
+   <div class="miasta-pk"><div><b>0 zł</b><span>dostawa kurierem lub do Paczkomatu</span></div><div><b>3 dni</b><span>robocze do wysyłki ulotek</span></div><div><b>24 h</b><span>ekspres dla wybranych produktów</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sek faq" id="faq" aria-labelledby="h-faq">
+ <div class="wrap faq-uk">
+  <div class="glowa"><h2 id="h-faq">Najczęstsze pytania</h2><p>Nie ma tu odpowiedzi? Napisz na <a href="mailto:kontakt@drukujesie.pl">kontakt@drukujesie.pl</a> albo zadzwoń: <a href="tel:+48731977433">+48 731 977 433</a>.</p></div>
+  <div class="faq-l"><details open><summary>Jak złożyć zamówienie?</summary><p>Wybierz produkt, ustaw parametry i nakład, a cena przeliczy się od razu. Potem wgraj plik do druku albo zaznacz, że potrzebujesz projektu, i opłać zamówienie online.</p></details><details><summary>Ile kosztuje dostawa?</summary><p>Dostawa kurierem lub do Paczkomatu jest darmowa na terenie całej Polski.</p></details><details><summary>Jak szybko wysyłacie zamówienia?</summary><p>Termin wysyłki widać na karcie każdego produktu. Większość produktów wysyłamy w kilka dni roboczych, a wybrane produkty także w ekspresie 24 h.</p></details><details><summary>Czy sprawdzacie pliki przed drukiem?</summary><p>Tak, każdy plik bezpłatnie sprawdzamy przed drukiem i dajemy znać, jeśli coś trzeba poprawić.</p></details><details><summary>Czy przygotujecie projekt?</summary><p>Tak, nasi graficy zaprojektują ulotkę, wizytówkę, kalendarz czy baner na podstawie Twoich materiałów.</p></details><details><summary>Czy macie rabaty dla agencji reklamowych?</summary><p>Tak, dla agencji i stałych klientów mamy indywidualne rabaty. Szczegóły w sekcji "Dla agencji".</p></details></div>
+ </div>
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jak złożyć zamówienie?", "acceptedAnswer": {"@type": "Answer", "text": "Wybierz produkt, ustaw parametry i nakład, a cena przeliczy się od razu. Potem wgraj plik do druku albo zaznacz, że potrzebujesz projektu, i opłać zamówienie online."}}, {"@type": "Question", "name": "Ile kosztuje dostawa?", "acceptedAnswer": {"@type": "Answer", "text": "Dostawa kurierem lub do Paczkomatu jest darmowa na terenie całej Polski."}}, {"@type": "Question", "name": "Jak szybko wysyłacie zamówienia?", "acceptedAnswer": {"@type": "Answer", "text": "Termin wysyłki widać na karcie każdego produktu. Większość produktów wysyłamy w kilka dni roboczych, a wybrane produkty także w ekspresie 24 h."}}, {"@type": "Question", "name": "Czy sprawdzacie pliki przed drukiem?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, każdy plik bezpłatnie sprawdzamy przed drukiem i dajemy znać, jeśli coś trzeba poprawić."}}, {"@type": "Question", "name": "Czy przygotujecie projekt?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, nasi graficy zaprojektują ulotkę, wizytówkę, kalendarz czy baner na podstawie Twoich materiałów."}}, {"@type": "Question", "name": "Czy macie rabaty dla agencji reklamowych?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, dla agencji i stałych klientów mamy indywidualne rabaty. Szczegóły w sekcji \"Dla agencji\"."}}]}</script>
+</section>
+
+<section class="sek blog-lin" id="blog" aria-labelledby="h-blog">
+ <div class="wrap">
+  <div class="glowa"><h2 id="h-blog">Blog drukarni</h2><p>Poradniki o przygotowaniu plików, wyborze papieru i materiałach reklamowych na konkretne okazje.</p></div>
+  <div class="blog-s"><article class="wpis"><figure><img src="img/kostki-1200.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Kostki mikrofonowe</small><h3>Kostki mikrofonowe z logo: jak wybrać rozmiar i kolor</h3><p>Na co zwrócić uwagę, zamawiając kostki dla radia, telewizji albo na konferencję.</p><em>5 min czytania</em></div></article><article class="wpis"><figure><img src="img/kalendarz-trojdzielny-800.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Kalendarze</small><h3>Ranking kalendarzy firmowych na 2027 rok</h3><p>Trójdzielne, jednodzielne, książkowe i spiralowane: który kalendarz dla kogo.</p><em>6 min czytania</em></div></article><article class="wpis"><figure><img src="img/ulotki-g1.webp" width="800" height="600" loading="lazy" decoding="async" alt=""></figure><div><small>Poradnik</small><h3>Jak przygotować ulotkę do druku: spady, CMYK i 300 dpi</h3><p>Najczęstsze błędy w plikach i krótka lista kontrolna przed wysłaniem projektu do drukarni.</p><em>5 min czytania</em></div></article></div>
  </div>
 </section>
 

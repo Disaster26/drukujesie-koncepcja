@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /
+Sitemap: https://drukujesie.pl/sitemap.xml
